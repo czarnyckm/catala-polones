@@ -5,4 +5,4 @@ Aprèn català o polonès.
  
 Nauka katalońskiego lub polskiego.
 
-https://ankiweb.net/shared/info/2144743732
+https://ankiweb.net/shared/info/535572341
